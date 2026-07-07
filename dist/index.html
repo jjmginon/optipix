@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OptiPix — Compress your images without losing focus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" type="module"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <p class="site-header__wordmark">Opti<span class="site-header__wordmark-accent">Pix</span></p>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1 class="hero__title">Compress your images without losing focus</h1>
+            <p class="hero__subtitle">Drop in your PNGs and JPGs, get back smaller files with the same sharp detail —
+                all processed in your browser and never stored.</p>
+        </section>
+
+        <section class="tool">
+            <section class="drop-zone">
+                <i class="far fa-images drop-zone__icon" aria-hidden="true"></i>
+                <p class="drop-zone__label">Drop your .png or .jpg files here!</p>
+                <button type="button" class="drop-zone__browse-btn">Browse files</button>
+                <input type="file" class="drop-zone__input" accept=".png,.jpg,.jpeg,image/png,image/jpeg" multiple
+                    hidden>
+                <p class="drop-zone__hint">Up to 20 images, max 4 MB each.</p>
+            </section>
+            <section class="results none">
+                <ul class="results__list">
+
+                </ul>
+            </section>
+        </section>
+
+        <section class="how-it-works">
+            <ul class="how-it-works__list">
+                <li class="how-it-works__item how-it-works__item--drop">
+                    <i class="fas fa-arrow-down-to-line how-it-works__icon" aria-hidden="true"></i>
+                    <p class="how-it-works__step-title">Drop</p>
+                    <p class="how-it-works__step-desc">Drag your images into the frame, or click browse.</p>
+                </li>
+                <li class="how-it-works__item how-it-works__item--compress">
+                    <i class="fas fa-compress how-it-works__icon" aria-hidden="true"></i>
+                    <p class="how-it-works__step-title">Compress</p>
+                    <p class="how-it-works__step-desc">Each file is optimized automatically — no settings to tweak.</p>
+                </li>
+                <li class="how-it-works__item how-it-works__item--download">
+                    <i class="fas fa-download how-it-works__icon" aria-hidden="true"></i>
+                    <p class="how-it-works__step-title">Download</p>
+                    <p class="how-it-works__step-desc">Grab the compressed version, see exactly what you saved.</p>
+                </li>
+            </ul>
+        </section>
+    </main>
+    <dialog class="modal">
+        <div class="modal__content">
+            <p class="modal__message"></p>
+            <button type="button" class="modal__button">Okay</button>
+        </div>
+    </dialog>
+</body>
+
+</html>
