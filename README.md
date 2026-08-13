@@ -22,15 +22,16 @@ This site demonstrates how a simple utility tool can be elevated into a polished
 optipix/
 │
 ├── dist/
-│   ├── index.html         # Main entry point
+│   ├── index.html          # Main entry point
 │   ├── css/
-│   │   └── styles.css     # Global styles, variables, layout
-│   └── js/
-│       ├── Counter.js     # Simple incrementing ID counter
-│       └── script.js      # App logic and DOM handling
+│   │   └── styles.css      # Global styles, variables, layout
+│   ├── js/
+│   │   ├── Counter.js      # Simple incrementing ID counter
+│   │   └── script.js       # App logic and DOM handling
+│   └── favicon/            # Favicon and PWA assets
 │
 ├── serverless/
-│   └── compress_files.mjs # Netlify function — image compression via sharp
+│   └── compress_files.mjs  # Netlify function — image compression via sharp
 │
 ├── netlify.toml            # Build + functions configuration
 ├── package.json
