@@ -2,6 +2,8 @@
 
 OptiPix is an image compression tool built in 2026 with a mobile‑first structure, vanilla JavaScript, and a lightweight Netlify serverless function. Inspired by the precision of camera optics, the project blends a bold "dopamine optics" visual identity with real, functional image compression — turning oversized PNGs and JPGs into lighter files without a visible loss in quality.
 
+**Live Demo:** [optipix.netlify.app](https://optipix.netlify.app/)
+
 ---
 
 ## 🌐 Project Overview
